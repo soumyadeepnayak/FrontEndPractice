@@ -1,0 +1,49 @@
+.flex-box{
+    display: flex;
+    flex-direction: column;
+    font-family: Arial;
+    border: 0px;
+    border-style: solid;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 20px;
+    width: 380px;
+    box-shadow: 0px 0px 7px rgba(0, 0, 0, 0.3);
+    border-radius: 3px;
+}
+.header{
+    color: grey;
+    font-size: 13px;
+}
+.flex-1{
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+}
+img{
+    height: 40px;
+    width: 40px;
+    border-radius: 40px;
+    object-fit: cover;
+    object-position: center;
+}
+.content{
+    padding-left: 10px;
+}
+.line-1{
+    display: flex;
+    justify-content: space-between;
+}
+.subject{
+    font-weight: bold;
+}
+.time{
+    color: grey;
+}
+.line-2{
+    font-weight: bold;
+}
+.line-3{
+    color: grey;
+}

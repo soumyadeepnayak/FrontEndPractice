@@ -1,0 +1,21 @@
+.flex-box{
+    display: flex;
+    height: 50px;
+}
+.flex-1{
+    background-color: lightpink;
+    width: 100px;
+}
+
+.flex-2{
+    background-color: lightblue;
+    width: 200px;
+}
+.flex-2-1{
+    display: flex;
+    justify-content: space-between;
+}
+.flex-2-11,.flex-2-12{
+    background-color: black;
+    color: white;
+}

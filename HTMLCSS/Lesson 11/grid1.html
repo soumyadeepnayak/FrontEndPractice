@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="display: grid;
+        grid-template-columns: 100px 100px;">
+        <div style="background-color: lightblue;">div 1</div>
+        <div style="background-color: lightgreen;">div 2 </div>
+    </div>
+
+    <div style="display: grid;
+        margin-top: 30px;
+        grid-template-columns: 100px 100px 200px;">
+        <div style="background-color: lightblue;">100px</div>
+        <div style="background-color: lightgreen;">100px <p>text</p> </div>
+        <div style="background-color: lightpink;">200px</div>
+        <div style="background-color: lightpink;">200px</div>
+    </div>
+
+    <div style="display: grid;
+        margin-top: 30px;
+        grid-template-columns: 100px 1fr;">
+        <div style="background-color: lightblue;">100px</div>
+        <div style="background-color: lightgreen;">1fr</div>
+    </div>
+
+    <div style="display: grid;
+        margin-top: 30px;
+        grid-template-columns: 100px 1fr 2fr;">
+        <div style="background-color: lightblue;">100px</div>
+        <div style="background-color: lightgreen;">1fr</div>
+        <div style="background-color: lightpink;">2fr</div>
+        <!-- 1fr means what is free space left here will be taken by the 1fr -->
+    </div>
+
+    
+    <div style="display: grid;
+        margin-top: 30px;
+        grid-template-columns: 1fr 1fr 1fr;
+        column-gap: 20px;
+        row-gap: 40px; ">
+        <div style="background-color: lightblue; height: 200px;">1fr</div>
+        <div style="background-color: lightgreen; height: 200px;">1fr</div>
+        <div style="background-color: lightpink; height: 200px;">1fr</div>
+        <div style="background-color: lightpink; height: 200px;">1fr</div>
+        <div style="background-color: lightblue; height: 200px;">1fr</div>
+        <div style="background-color: lightgreen; height: 200px;">1fr</div>
+    </div>
+</body>
+</html>
+
+<!-- 
+    what is grid??
+    A grid is a layout which has rows and columns 
+    ex 2 by 3 grid means 2 rows and 3 columns 
+    by using grid-template-columns property in css we can tell how many columns should be there of which size 
+    grid automatically adjust as per the contents inside it and have no space between two grids
+    when there is more divs than columns then divs move to the next row like when we have 3 columns and  4 divs then in row 1 we have 3 divs and in row 2, 1 more div will move automatically
+-->

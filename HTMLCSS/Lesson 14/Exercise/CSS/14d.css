@@ -1,0 +1,44 @@
+body{
+    height: 3000px;
+    font-family: arial;
+}
+.right-sidebar{
+    width: 100px;
+    background-color: rgb(54, 126, 35);
+    color: white;
+    position: fixed;
+    right: 0px;
+    top: 0px;
+    bottom: 0px;
+}
+.overlay{
+    background-color: rgba(0,0,0,0.8);
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    left: 0px;
+    right: 0px;
+    top: 0px;
+    bottom: 0px;
+    align-items: center;
+    justify-content: center;
+
+}
+.center-box{
+    width: 300px;
+    border-radius: 5px;
+    background-color: white;
+    padding-left: 15px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.title{
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    margin-top: 0px;
+}
+.description{
+    margin-top: 0px;
+    margin-bottom: 10px;
+}

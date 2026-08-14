@@ -1,0 +1,89 @@
+<style>
+    .subscribe-button{
+        background-color: rgb(200,0,0);
+        color: white;
+        border: 0;
+        height: 36px;
+        width: 110;
+        border-radius: 2px;
+        cursor: pointer;
+        margin-right: 10px;
+        transition: opacity 0.15s;
+    }
+
+    .subscribe-button:hover{
+        opacity: 0.8;
+    }
+
+    .subscribe-button:active{
+        opacity: 0.5;
+    }
+
+    .join-button{
+        color: rgb(57, 129, 220);
+        background-color: white;
+        border: 1;
+        border-color: rgb(57, 129, 220);
+        width: 50px;
+        height: 36px;
+        border-radius: 2px;
+        cursor: pointer;
+        border-style: solid;
+        border-width: 1px;
+        margin-right: 10px;
+        transition: background-color .15s,
+            color .15s;
+    }
+
+    .join-button:hover{
+        background-color: rgb(57, 129, 220);
+        color: white;
+    }
+
+    .join-button:active{
+        opacity: 0.6;
+    }
+
+    .tweet-button{
+        color: white;
+        background-color: rgb(29, 154, 241);
+        border: 0;
+        width: 70px;
+        height: 36px;
+        border-radius: 18px; /* to get rounded border just put half of the height/width which is lower take it*/ 
+        font-weight: bold;
+        cursor: pointer;
+        font-size: 16px;
+        transition: box-shadow 0.15s;
+        
+    }
+
+    .tweet-button:hover{
+        box-shadow: 5px 5px 10px rgba(0, 0, 0, .15);
+    }
+
+    .tweet-button:active{
+        opacity: .7;
+    }
+
+</style>
+<button class="subscribe-button">SUBSCRIBE</button>
+<button class="join-button">JOIN</button>
+<button class="tweet-button">Tweet</button>
+
+
+<!-- 
+    jo ":hover" css mai likha h  usko hum psuedo class bolte h.
+
+    buttons mai shadow add karne ke liye hum box-shadow property ka use karte h. isme 4 properties hote h.
+    1. horizontal offset 2. vertical offset 3. blur radius
+    4. color isme try krna rgba wala color use krna jisse ki shadow transparent lage.
+    eg: box-shadow: 5px 5px 10px rgba(0, 0, 0, .15);
+
+    transition property ka use hum kisi bhi element ke hover effect ko smooth karne ke liye karte h. isme hum 2 cheeze specify karte h.
+    1. property name jisko hum smooth karna chahte h.  
+    2. duration of the transition in seconds.
+    aur isko hum ":hover" ke sath use karte h.
+
+
+-->

@@ -1,0 +1,28 @@
+.container{
+    border: 1px;
+    border-color: black;
+    border-style: solid;
+    border-radius: 5px;
+    width: 400px;
+}
+
+.flex{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    font-family: Arial;
+}
+
+.notification{
+    background-color: rgb(64, 109, 237);
+    color: white;
+    padding-top: 3px;
+    padding-left: 10px;
+    padding-bottom: 3px;
+    padding-right: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+}

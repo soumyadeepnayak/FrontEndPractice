@@ -1,0 +1,42 @@
+p {
+    font-family: Arial;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+input {
+    font-family: Arial;
+    display: block;
+    background-color: rgb(192, 190, 190);
+    border: 0px;
+    padding-left: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    padding-right: 100px;
+}
+
+.request-button {
+    font-family: Arial;
+    background-color: black;
+    color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: 0px;
+    cursor: pointer;
+}
+
+.schedule-button {
+    font-family: Arial;
+    background-color: rgb(192, 190, 190);
+    color: black;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: 0px;
+    cursor: pointer;
+    margin-left: 10px;
+}

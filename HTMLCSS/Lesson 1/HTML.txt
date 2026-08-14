@@ -1,0 +1,4 @@
+HTML is HyperText Markup Language
+It's a tool to create website
+HTML Element --> P tag, Button tag
+Syntax 

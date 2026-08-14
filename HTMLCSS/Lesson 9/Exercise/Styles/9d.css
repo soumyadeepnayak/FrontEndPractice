@@ -1,0 +1,19 @@
+.div-1{
+    background-color: rgb(32, 33, 32);
+    width: 350px;
+    padding-left: 10px;
+    padding-top: 5px;
+    padding-bottom: 10px;
+}
+.line-1{
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+.line-2{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: rgb(155, 154, 155);
+}

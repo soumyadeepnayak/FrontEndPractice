@@ -1,0 +1,37 @@
+.flex-box{
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(112, 85, 172);
+    justify-content: space-between;
+    height: 40px;
+    align-items: center;
+}
+
+.home{
+    color: white;
+    padding-left: 10px;
+}
+
+input{
+    width: 250px;
+    border: 0px;
+    border-radius: 15px;
+    padding-left: 15px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.download{
+    padding-right: 5px;
+}
+
+button{
+    background-color: transparent;
+    border: 1px;
+    border-style: solid;
+    color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 7px;
+    padding-top: 7px;
+}

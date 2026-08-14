@@ -1,0 +1,14 @@
+.flex{
+    display: flex;
+    flex-direction: row;
+    border-width: 1px;
+    border-style: solid;
+    height: 50px;
+    border-color: grey;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item{
+    background-color: lightpink;
+}
