@@ -1,0 +1,30 @@
+body{
+    height: 3000px;
+}
+
+
+.close-button{
+    background-color: black;
+    color: white;
+    position: absolute;
+    /* right: 15px; */
+    top: -25px;
+    left: -25px;
+    font-size: 25px;
+    /* padding: 10px; */
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-radius: 40px;
+}
+
+.container{
+    width: 320px;
+    height: 180px;
+    background-color: gray;
+    position: fixed;
+    bottom: 5px;
+    right: 5px;
+
+}
